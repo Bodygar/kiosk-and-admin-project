@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiosk - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Checkout</h1>
+        <button onclick="window.location.href='cart.html'">Back to Cart</button>
+    </header>
+
+    <div class="checkout-container">
+        <h2>Total: ₱<span id="checkout-total">0.00</span></h2>
+        <h3>Choose Payment Method</h3>
+        <div class="payment-methods">
+            <button id="cash-btn" class="payment-btn">Cash</button>
+            <button id="gcash-btn" class="payment-btn">G-Cash</button>
+        </div>
+
+        <div id="payment-instruction" class="hidden">
+            <p id="instruction-text"></p>
+            <div id="qr-code" class="hidden">
+                <img src="qr-placeholder.png" alt="QR Code" style="width: 200px; height: 200px;">
+            </div>
+            <button id="confirm-payment" class="hidden">Confirm Payment</button>
+        </div>
+
+        <div id="receipt" class="hidden">
+            <h3>Payment Successful!</h3>
+            <p>Order ID: <span id="order-id"></span></p>
+            <div id="receipt-items"></div>
+            <p>Total: ₱<span id="receipt-total"></span></p>
+            <button onclick="window.location.href='welcome.html'">New Order</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
